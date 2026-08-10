@@ -1,0 +1,6 @@
+node_modules/
+.env
+dist/
+uploads/*
+!uploads/placeholder-food.jpg
+.DS_Store
