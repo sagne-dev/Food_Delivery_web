@@ -16,8 +16,8 @@ const foodSchema = new mongoose.Schema(
         "Pizza",
         "Burger",
         "Pasta & Sides",
-        "Drinks & Juices",
-        "Desserts",
+        "Drink & Juice",
+       
       ],
     },
     isAvailable: { type: Boolean, default: true },
